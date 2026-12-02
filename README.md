@@ -1,7 +1,30 @@
-# Logic and Proof
+# Logic and Proof 日本語版 ― 論理と証明
 
-<!-- Modified to link the Japanese edition. -->
+本書は『Logic and Proof』の非公式日本語翻訳版です。
+
+## 原著者
+
+- Jeremy Avigad
+- Joseph Hua
+- Robert Y. Lewis
+- Floris van Doorn
+
+## 原著リポジトリ
+
+<https://github.com/leanprover-community/logic_and_proof>
+
+## ライセンス
+
+[Apache License, Version 2.0](LICENSE)
+
+本書は原著を日本語に翻訳し、一部の表現および解説を変更したものです。原著の著作権表示およびライセンスは引き継がれています。
+
+本翻訳版は原著者による公式な翻訳ではありません。
+
+<!-- Modified to identify and link the Japanese edition. -->
 [日本語版「論理と証明」](README-ja.md)
+
+# Logic and Proof
 
 This is a textbook for learning logic and proofs, 
 as well as interactive theorem proving with `lean4`,
