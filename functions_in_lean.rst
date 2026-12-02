@@ -1,3 +1,5 @@
+.. Modified to correct the reStructuredText formatting of a Lean example.
+
 Functions in Lean
 =================
 
@@ -205,9 +207,10 @@ Marking the variables ``x₁`` and ``x₂`` implicit in the definition of ``Inje
 We can then prove that the identity function is bijective:
 
 .. code-block:: lean
+
    import Mathlib
    open Function
-   
+
    namespace hidden
    variable {X Y Z : Type}
 

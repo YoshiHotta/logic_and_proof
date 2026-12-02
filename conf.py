@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Modified for the local PDF build and the parallel Japanese source tree.
 #
 # Logic and Proof documentation build configuration file, created by
 # sphinx-quickstart on Tue Aug  8 19:01:05 2017.
@@ -63,12 +64,12 @@ release = u'3.18.4'
 #
 # This is also used if you do content translation via gettext catalogs.
 # Usually you set "language" from the command line for these cases.
-language = None
+language = 'en'
 
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This patterns also effect to html_static_path and html_extra_path
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '.venv', 'exclude']
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '.venv', 'exclude', 'ja']
 
 # The name of the Pygments (syntax highlighting) style to use.
 pygments_style = 'sphinx'
@@ -172,7 +173,7 @@ latex_elements = {
 #  author, documentclass [howto, manual, or own class]).
 latex_documents = [
     (master_doc, 'logic_and_proof.tex', u'Logic and Proof',
-     u'Jeremy Avigad, Joseph Hua, Robert Y. Lewis, and Floris van Doorn', 'manual'),
+     r'Jeremy Avigad, Joseph Hua,\\Robert Y. Lewis, and Floris van Doorn', 'manual'),
 ]
 
 

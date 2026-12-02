@@ -1,0 +1,16 @@
+Logic and Proof (Japanese translation / 日本語訳)
+
+Original authors: Jeremy Avigad, Joseph Hua, Robert Y. Lewis, and Floris van Doorn.
+The Lean 3 text was written by Jeremy Avigad, Robert Y. Lewis, and Floris van
+Doorn. Joseph Hua adapted it for Lean 4.
+Original copyright: Copyright 2017, Jeremy Avigad, Joseph Hua, Robert Y. Lewis,
+and Floris van Doorn.
+Original source: https://github.com/leanprover-community/logic_and_proof
+Source revision: ce02070c7de23777681cba0926aaf52473bff867
+
+The Japanese edition is a modified translation of the original. It adds a
+Japanese source tree and build configuration and incorporates limited changes
+to the original build and document markup. The original authors are credited
+as the authors of the English text.
+
+Licensed under the Apache License, Version 2.0. See LICENSE for the full text.

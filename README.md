@@ -1,5 +1,8 @@
 # Logic and Proof
 
+<!-- Modified to link the Japanese edition. -->
+[日本語版「論理と証明」](README-ja.md)
+
 This is a textbook for learning logic and proofs, 
 as well as interactive theorem proving with `lean4`,
 written by Jeremy Avigad, Joseph Hua, Robert Y. Lewis, and Floris van Doorn. 

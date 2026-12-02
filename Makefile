@@ -1,4 +1,5 @@
 # Minimal makefile for Sphinx documentation
+# Modified for local build dependencies and the Japanese edition.
 #
 
 # You can set these variables from the command line.
@@ -12,15 +13,19 @@ BUILDDIR      = _build
 help:
 	@$(SPHINXBUILD) -M help "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
 
-VENVDIR := "$HOME/.pyenv/versions/environment3.5.4"
-export PATH := $(VENVDIR)/bin:$(PATH)
+VENVDIR      ?= $(if $(wildcard .venv/bin/python),$(CURDIR)/.venv,$(HOME)/.pyenv/versions/environment3.5.4)
+TEXLIVEBIN   ?= $(dir $(firstword $(wildcard $(CURDIR)/.venv/texlive/bin/*/xelatex)))
+export PATH  := $(VENVDIR)/bin:$(if $(TEXLIVEBIN),$(TEXLIVEBIN):)$(PATH)
 
 install-deps:
 	# test -f $(VENVDIR)/bin/pip || python3 -m venv $(VENVDIR)
 	# pip install https://bitbucket.org/gebner/pygments-main/get/default.tar.gz#egg=Pygments
 	# pip install 'wheel>=0.29' # needed for old ubuntu versions, https://github.com/pallets/markupsafe/issues/59
 	# pip install sphinx
-.PHONY: help Makefile
+.PHONY: help Makefile latexpdf-ja
+
+latexpdf-ja:
+	@$(SPHINXBUILD) -M latexpdf "ja" "$(BUILDDIR)/ja" $(SPHINXOPTS) $(O)
 
 images:
 	cd latex_images && make copy_images
