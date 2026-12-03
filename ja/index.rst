@@ -1,4 +1,4 @@
-.. 日本語版に向けて改変したファイルです。原著者と配布条件は NOTICE および LICENSE を参照してください。
+.. 日本語版に向けて改変したファイルである。原著者と配布条件は NOTICE および LICENSE を参照のこと。
 
 論理と証明
 ==========
@@ -7,7 +7,7 @@
 
 **原著者**　Jeremy Avigad、Joseph Hua、Robert Y. Lewis、Floris van Doorn
 
-英語版 Copyright 2017, Jeremy Avigad, Joseph Hua, Robert Y. Lewis, and Floris van Doorn. 本書は原著の日本語訳（機械翻訳をもとにした草稿）です。原著と日本語版は Apache License, Version 2.0 のもとで配布されます。
+英語版 Copyright 2017, Jeremy Avigad, Joseph Hua, Robert Y. Lewis, and Floris van Doorn. 本書は原著の日本語訳（機械翻訳をもとにした草稿）である。原著と日本語版は Apache License, Version 2.0 のもとで配布される。
 
 `翻訳元のリビジョン <https://github.com/leanprover-community/logic_and_proof/tree/ce02070c7de23777681cba0926aaf52473bff867>`_
 

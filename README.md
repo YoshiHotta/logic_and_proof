@@ -1,6 +1,6 @@
 # Logic and Proof 日本語版 ― 論理と証明
 
-**[日本語版 PDF（250ページ）](pdf/logic_and_proof_ja.pdf?raw=true)** ・ **[英語版 PDF（232ページ）](pdf/logic_and_proof.pdf?raw=true)**
+**[日本語版 PDF（248ページ）](pdf/logic_and_proof_ja.pdf?raw=true)** ・ **[英語版 PDF（232ページ）](pdf/logic_and_proof.pdf?raw=true)**
 
 本書は『Logic and Proof』の非公式日本語翻訳版です。
 
